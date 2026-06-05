@@ -1,0 +1,7 @@
+*.log
+*.smcl
+*.stpr
+~$*.docx
+~$*.doc
+.DS_Store
+Thumbs.db
